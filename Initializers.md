@@ -1,0 +1,1 @@
+BottomSheet offers six different initializers that vary in purpose. The easiest to get started is probably [`init(_:stops:content:)`](https://github.com/jakcharvat/SwiftUIBottomSheet/wiki/init(_:key:content:)).
